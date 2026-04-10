@@ -8,7 +8,7 @@ app.use(express.json()) // Permite que o servidor entenda JSON
 
 // Rota de teste
 app.get('/api/veiculo', (req, res) => {
-    res.json({ kmAtual: 45000 }) //Simulando o que virá do banco de dados
+    res.json({ kmAtual: 50 }) //Simulando o que virá do banco de dados
 })
 
 const PORTA = process.env.PORTA || 5000
